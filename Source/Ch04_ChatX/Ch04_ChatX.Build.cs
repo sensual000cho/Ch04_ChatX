@@ -12,7 +12,7 @@ public class Ch04_ChatX : ModuleRules
 		{
 			"Core", "CoreUObject", "Engine", "InputCore", "EnhancedInput",
 			//UI
-			"UMG"
+			"UMG","Slate","slateCore"
 		});
 
 		PrivateDependencyModuleNames.AddRange(new string[] {  });

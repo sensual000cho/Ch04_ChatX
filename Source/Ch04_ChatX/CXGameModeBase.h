@@ -9,9 +9,11 @@
 /**
  * 
  */
+
+
 UCLASS()
 class CH04_CHATX_API ACXGameModeBase : public AGameModeBase
 {
 	GENERATED_BODY()
-	
+
 };
