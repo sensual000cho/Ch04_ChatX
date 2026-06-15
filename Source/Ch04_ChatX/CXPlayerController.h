@@ -17,6 +17,13 @@ class CH04_CHATX_API ACXPlayerController : public APlayerController
 	GENERATED_BODY()
 	
 public:
+	
+	UFUNCTION(Client,Reliable)
+	void ClientRPCPrintChatMessageString(const FString&InChatMessageString);
+	
+	UFUNCTION(Server,Reliable)
+	void ServerRPCPrintChatMessageString(const FString& InChatMessageString);
+
 	virtual void BeginPlay() override;
 
 	void SetChatMessageString(const FString& InChatMessageString);

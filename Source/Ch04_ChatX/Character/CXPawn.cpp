@@ -1,0 +1,39 @@
+//CXPawn.cpp
+
+#include "CXPawn.h"
+#include <Ch04_ChatX/Ch04_ChatX.h>
+
+void ACXPawn::BeginPlay()
+{
+	Super::BeginPlay();
+
+	FString NetRoleString = ChatXFunctionLibrary::GetRoleString(this);
+	FString CombinedString = FString::Printf(TEXT("CXPawn::BeginPlay() %s[%s]"), *ChatXFunctionLibrary::GetNetModeString(this), *NetRoleString);
+	ChatXFunctionLibrary::MyPrintString(this, CombinedString, 10.0f);
+}
+
+void ACXPawn::PossessedBy(AController* NewController)
+{
+	Super::PossessedBy(NewController);
+
+	FString NetRoleString = ChatXFunctionLibrary::GetRoleString(this);
+	FString CombinedString = FString::Printf(TEXT("CXPawn::PossessedBy() %s[%s]"), *ChatXFunctionLibrary::GetNetModeString(this), *NetRoleString);
+	ChatXFunctionLibrary::MyPrintString(this, CombinedString, 10.0f);
+}
+             
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

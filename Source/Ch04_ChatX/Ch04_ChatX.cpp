@@ -1,4 +1,4 @@
-// Copyright Epic Games, Inc. All Rights Reserved.
+//ChaX.cpp
 
 #include "Ch04_ChatX.h"
 #include "Modules/ModuleManager.h"
